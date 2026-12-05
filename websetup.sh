@@ -4,7 +4,7 @@
 echo "###############################"
 echo "##### Installing Packages #####"
 echo "###############################"
-sudo yum install httpd wget zip unzip -y
+sudo yum install httpd wget zip unzip -y > /dev/null
 echo
 
 #Start & Enable Service
@@ -20,8 +20,8 @@ echo "########################################"
 echo "##### Starting Artifact Deployment #####"
 echo "########################################"
 cd /tmp
-wget https://www.tooplate.com/zip-templates/2162_stackcraft.zip
-unzip 2162_stackcraft.zip
+wget https://www.tooplate.com/zip-templates/2162_stackcraft.zip > /dev/null
+unzip 2162_stackcraft.zip > /dev/null
 sudo cp -r 2162_stackcraft/* /var/www/html/
 echo
 
