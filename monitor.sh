@@ -13,6 +13,6 @@ else
     then
             echo "HTTPD process started successfully"
     else
-            echo "Failed to start HTTPD process"
+            echo "Failed to start HTTPD process, please check the logs or contact the administrator"
     fi
 fi
