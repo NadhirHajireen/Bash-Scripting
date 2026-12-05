@@ -1,6 +1,6 @@
 #!/bin/bash
-
-ls /var/run/httpd/httpd.pid
+echo "=========================================================="
+ls /var/run/httpd/httpd.pid &> /dev/null
 
 if [ $? -eq 0 ]
 then
@@ -16,3 +16,4 @@ else
             echo "Failed to start HTTPD process, please check the logs or contact the administrator"
     fi
 fi
+echo "=========================================================="
