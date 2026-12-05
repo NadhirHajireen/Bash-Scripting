@@ -11,5 +11,8 @@ then
         echo "$NUM is greater than 100"
         echo
         date
+else
+        echo "$NUM is less than or equal to 100"
 fi
 echo "Script is execution is completed"
+echo
