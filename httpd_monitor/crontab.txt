@@ -1,0 +1,4 @@
+#MM HH DOM mm DOW
+#30 20 * * *
+
+* * * * * /opt/scripts/monitor.sh &>> /var/log/monitor_httpd.log
