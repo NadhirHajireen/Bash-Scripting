@@ -12,4 +12,4 @@ then
         echo
         date
 fi
-echo
+echo "Script is execution is completed"
