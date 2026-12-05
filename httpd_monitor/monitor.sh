@@ -1,7 +1,8 @@
 #!/bin/bash
 
-echo "=========================================================="
 date
+
+echo "=========================================================="
 
 httpd -v &> /dev/null
 
@@ -25,6 +26,7 @@ then
                         echo "HTTPD process started successfully"
                 else
                         echo "Failed to start HTTPD process, please check the logs or contact the administrator"
+                        exit 1
                 fi
         fi
 else
@@ -44,9 +46,11 @@ else
                         echo "HTTPD process started successfully"
                 else
                         echo "Failed to start HTTPD process"
+                        exit 1
                 fi
         else
                 echo "Failed to install HTTPD"
+                exit 1
         fi
 fi
 
@@ -67,9 +71,12 @@ else
                 echo "HTTPD enabled successfully"
         else
                 echo "Failed to enable HTTPD"
+                exit 1
         fi
 fi
 
 echo "=========================================================="
 echo "HTTPD setup completed successfully"
 echo "=========================================================="
+
+exit 0
