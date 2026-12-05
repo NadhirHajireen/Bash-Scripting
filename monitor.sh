@@ -4,10 +4,15 @@ ls /var/run/httpd/httpd.pid
 
 if [ $? -eq 0 ]
 then
-        echo "HTTPD process is running"
+    echo "HTTPD process is running"
 else
-        echo "HTTPD process is not running"
-        echo "Starting the process"
-        systemctl start httpd
-        echo "HTTPD process started"
+    echo "HTTPD process is not running"
+    echo "Starting the process"
+    systemctl start httpd
+    if [ $? -eq 0 ]
+    then
+            echo "HTTPD process started successfully"
+    else
+            echo "Failed to start HTTPD process"
+    fi
 fi
